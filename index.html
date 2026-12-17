@@ -1,0 +1,1963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Grace In Bloom</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:
+        linear-gradient(
+            rgba(255,240,245,.15),
+            rgba(255,250,240,.20)
+        ),
+        url('background1.png');
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-attachment:fixed;
+
+    background-repeat:no-repeat;
+
+    color:white;
+
+}
+
+/* ======================================== SECTION TITLES - BOLD PINK GLOW ======================================== */
+
+.section-title{
+
+    text-align:center;
+
+    font-size:3rem;
+
+    font-weight:900;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    color:#FFEEF6;
+
+    margin-bottom:50px;
+
+    -webkit-text-stroke:.5px #B61860;
+
+    text-shadow:
+        0 0 3px #8B174C,
+        0 0 8px #C2185B,
+        0 0 15px rgba(255,20,147,.8),
+        0 0 30px rgba(255,105,180,.6);
+}
+
+
+
+
+/* ======================================== BIBLE VERSE CARD TITLES ======================================== */
+
+#verses .card h3{
+
+    color:#AD1457;
+
+    font-size:1.5rem;
+
+    font-weight:900;
+
+    text-align:center;
+
+    text-shadow:
+        0 0 5px rgba(255,105,180,.3);
+}
+
+/* ======================================== BIBLE VERSE TEXT ======================================== */
+
+#verses .card p{
+
+    color:#6B2145;
+
+    font-size:1.15rem;
+
+    font-weight:700;
+
+    line-height:1.8;
+
+    text-align:center;
+
+    letter-spacing:.2px;
+
+    text-shadow:none;
+}
+
+/* ======================================== BIBLE VERSE CARDS ======================================== */
+
+#verses .card{
+
+    background:rgba(255,248,240,.88);
+
+    border:1px solid rgba(194,24,91,.35);
+
+    border-radius:22px;
+
+    padding:30px 25px;
+
+    backdrop-filter:blur(10px);
+
+    transition:all .3s ease;
+}
+
+/* ======================================== INSPIRATION GALLERY SHOWCASE ======================================== */
+
+.inspiration-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+    margin-top:40px;
+}
+
+/* ======================================== INSPIRATION IMAGE CONTAINER ======================================== */
+
+.inspiration-item{
+
+    position:relative;
+
+    border-radius:20px;
+
+    overflow:hidden;
+}
+
+/* ======================================== INSPIRATION IMAGE ======================================== */
+
+.inspiration-item img{
+
+    width:100%;
+
+    height:400px;
+
+    object-fit:cover;
+
+    display:block;
+
+    border-radius:20px;
+}
+
+/* ======================================== INSPIRATION CARDS ======================================== */
+
+#inspiration .inspiration-card{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:85%;
+
+    min-height:150px;
+
+    background:rgba(255,248,240,.75);
+
+    border:1px solid rgba(255,182,217,.5);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    backdrop-filter:blur(12px);
+
+    transition:box-shadow .3s ease;
+}
+
+/* ======================================== INSPIRATION QUOTE TEXT ======================================== */
+
+#inspiration .inspiration-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    min-height:200px;
+
+}
+
+#inspiration .inspiration-card p{
+
+    color:#AD1457;
+
+    font-size:1.3rem;
+
+    font-weight:900;
+
+    line-height:1.8;
+
+    text-align:center;
+
+    margin:0;
+
+    width:100%;
+
+    text-shadow:none;
+}
+
+/* ======================================== JOURNAL CAPTION ======================================== */
+
+
+.journal-caption{
+
+    max-width:800px;
+    width:fit-content;
+
+    margin:35px auto 0;
+    padding:18px 35px;
+
+    text-align:center;
+
+    font-size:1.2rem;
+    font-weight:900;
+
+    color:#8B174C;
+    line-height:1.8;
+
+    background:rgba(255,248,240,.85);
+
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+
+    border:1px solid rgba(194,24,91,.4);
+    border-radius:20px;
+
+    text-shadow:none;
+
+    box-shadow:
+        0 0 15px rgba(255,182,217,.3);
+}
+
+/* ======================================== PINK GLOW HOVER ======================================== */
+
+#inspiration .inspiration-card:hover{
+
+    box-shadow:
+        0 0 15px #FFB6D9,
+        0 0 30px rgba(255,105,180,.7),
+        0 0 50px rgba(255,182,217,.5);
+}
+
+
+
+/* ======================================== INSPIRATION JOURNAL ======================================== */
+
+.journal-intro{
+
+    max-width:800px;
+
+    width:fit-content;
+
+    margin:0 auto 40px;
+
+    padding:18px 35px;
+
+    text-align:center;
+
+    font-size:1.2rem;
+
+    font-weight:700;
+
+    font-style:italic;
+
+    color:#8B174C;
+
+    line-height:1.8;
+
+    background:rgba(255,248,240,.65);
+
+    backdrop-filter:blur(15px);
+
+    -webkit-backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,182,217,.5);
+
+    border-radius:20px;
+
+    box-shadow:
+        0 0 15px rgba(255,182,217,.3);
+
+}
+
+/* JOURNAL CONTAINER */
+
+.journal-container{
+
+    width:420px;
+
+    max-width:90%;
+
+    height:540px;
+
+    margin:40px auto;
+
+    perspective:2000px;
+}
+
+/* JOURNAL BOOK */
+
+.journal-book{
+
+    width:100%;
+
+    height:100%;
+
+    position:relative;
+
+    transform-style:preserve-3d;
+
+    filter:drop-shadow(
+        0 15px 20px rgba(0,0,0,.25)
+    );
+}
+
+/* NEXT PAGE */
+
+.journal-next-page{
+
+    position:absolute;
+
+    inset:0;
+
+    background:#FFF8F0;
+
+    border-radius:10px 20px 20px 10px;
+
+    overflow:hidden;
+
+    border-left:8px solid #E8B4C6;
+
+    box-shadow:
+        0 0 15px rgba(255,182,217,.4);
+}
+
+.journal-next-page img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:contain;
+
+    display:block;
+}
+
+/* TURNING JOURNAL PAGE */
+
+.journal-turning-page{
+
+    position:absolute;
+
+    inset:0;
+
+    transform-origin:left center;
+
+    transform-style:preserve-3d;
+
+    transform:rotateY(0deg);
+
+    transition:transform 1.8s ease-in-out;
+
+    z-index:2;
+}
+
+/* PAGE TURN ANIMATION */
+
+.journal-turning-page.turn{
+
+    transform:rotateY(-180deg);
+}
+
+/* FRONT AND BACK OF PAPER */
+
+.journal-page-front,
+.journal-page-back{
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:10px 20px 20px 10px;
+
+    backface-visibility:hidden;
+
+    -webkit-backface-visibility:hidden;
+
+    overflow:hidden;
+}
+
+/* FRONT PAGE */
+
+.journal-page-front{
+
+    background:#FFF8F0;
+
+    border-left:8px solid #E8B4C6;
+
+    box-shadow:
+        4px 5px 15px rgba(0,0,0,.15);
+}
+
+.journal-page-front img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:contain;
+
+    display:block;
+}
+
+/* BACK OF TURNING PAPER */
+
+.journal-page-back{
+
+    background:
+        linear-gradient(
+            90deg,
+            #F2D5DD,
+            #FFF8F0 20%,
+            #FFF5F8
+        );
+
+    transform:rotateY(180deg);
+
+    border-right:2px solid #E8B4C6;
+
+    box-shadow:
+        0 0 15px rgba(0,0,0,.1);
+}
+
+/* CAPTION */
+
+.journal-caption{
+
+    text-align:center;
+
+color:#8B174C;
+
+    font-size:1.05rem;
+
+    font-style:italic;
+
+    margin-top:30px;
+
+    line-height:1.8;
+}
+
+/* ======================================== MOBILE ======================================== */
+
+@media(max-width:768px){
+
+    .journal-container{
+
+        width:280px;
+
+        height:380px;
+
+    }
+
+    .journal-intro{
+
+        font-size:1rem;
+
+    }
+
+}
+
+/* ======================================== POLAROID MEMORY LANE ======================================== */
+
+.memory-window{
+
+    width:100%;
+
+    max-width:900px;
+
+    margin:40px auto;
+
+    padding:20px;
+
+    overflow:hidden;
+
+    border-radius:25px;
+
+    background:rgba(255,214,230,.12);
+
+    border:1px solid rgba(255,182,217,.4);
+
+    backdrop-filter:blur(10px);
+}
+
+
+/* ======================================== MEMORY TRACK ======================================== */
+
+#memoryTrack{
+
+    display:flex;
+
+    flex-wrap:nowrap;
+
+    gap:18px;
+
+    width:100%;
+
+    margin:0;
+
+    padding:0;
+
+    align-items:stretch;
+
+    transition:transform .8s ease-in-out;
+}
+
+
+/* ======================================== POLAROID CARDS ======================================== */
+
+#memoryTrack .memory-card{
+
+    flex:0 0 calc((100% - 36px) / 3);
+
+    min-width:0;
+
+    min-height:290px;
+
+    padding:25px 18px 40px;
+
+    background:#FFF8F0;
+
+    border:7px solid #FFFFFF;
+
+    border-bottom:25px solid #FFFFFF;
+
+    border-radius:8px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    box-shadow:
+        0 5px 20px rgba(0,0,0,.2);
+
+    transition:box-shadow .3s ease;
+}
+
+
+/* ======================================== MEMORY NUMBER ======================================== */
+
+#memoryTrack .memory-number{
+
+    color:#C2185B;
+
+    font-size:.9rem;
+
+    font-weight:800;
+
+    margin-bottom:12px;
+}
+
+
+/* ======================================== MEMORY TITLE ======================================== */
+
+#memoryTrack .memory-card h3{
+
+    color:#C2185B;
+
+    font-size:1.3rem;
+
+    font-weight:900;
+
+    margin-bottom:15px;
+
+    text-align:center;
+}
+
+
+/* ======================================== MEMORY QUOTES ======================================== */
+
+#memoryTrack .memory-card p{
+
+    color:#59414B;
+
+    font-size:.95rem;
+
+    line-height:1.7;
+
+    text-align:center;
+
+    margin:0;
+}
+/* ======================================== MEMORY LANE INTRO ======================================== */
+
+.memory-intro{
+
+    max-width:850px;
+
+    margin:0 auto 40px;
+
+    text-align:center;
+
+    font-size:1.2rem;
+
+    font-style:italic;
+
+    font-weight:700;
+
+    color:#FFF0F6;
+
+    line-height:1.9;
+
+    text-shadow:
+        0 0 5px #C2185B,
+        0 0 10px rgba(194,24,91,.8),
+        0 0 20px rgba(255,105,180,.5);
+}
+/* ======================================== MEMORY LANE CAPTION ======================================== */
+
+.memory-caption{
+
+    max-width:850px;
+
+    margin:40px auto 0;
+
+    text-align:center;
+
+    font-size:1.3rem;
+
+    font-weight:900;
+
+    font-style:normal;
+
+    color:#FFF0F6;
+
+    line-height:1.8;
+
+    letter-spacing:.5px;
+
+    text-shadow:
+        0 0 5px #C2185B,
+        0 0 10px rgba(194,24,91,.8),
+        0 0 20px rgba(255,105,180,.5);
+}
+/* ======================================== PINK GLOW HOVER ======================================== */
+
+#memoryTrack .memory-card:hover{
+
+    box-shadow:
+        0 0 10px #FFB6D9,
+        0 0 25px rgba(255,182,217,.7),
+        0 0 45px rgba(255,182,217,.4);
+}
+
+
+/* ======================================== TABLET ======================================== */
+
+@media(max-width:768px){
+
+    #memoryTrack .memory-card{
+
+        flex-basis:calc((100% - 18px) / 2);
+    }
+
+}
+
+
+/* ======================================== MOBILE ======================================== */
+
+@media(max-width:480px){
+
+    #memoryTrack .memory-card{
+
+        flex-basis:100%;
+    }
+
+}
+
+/* ======================================== NAVIGATION ======================================== */
+
+nav{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    padding:20px 40px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+       background:rgba(255,192,203,.20);
+
+    backdrop-filter:blur(20px);
+
+    border-bottom:
+        1px solid rgba(255,255,255,.2);
+
+    z-index:1000;
+
+}
+
+.brand{
+
+    font-size:2rem;
+
+    font-weight:800;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    color:#FFF8F0;
+
+    text-shadow:
+        0 0 10px rgba(255,255,255,.6),
+        0 0 20px rgba(255,214,194,.5);
+}
+
+nav ul{
+
+    display:flex;
+
+    gap:30px;
+
+    list-style:none;
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:600;
+
+    font-size:1rem;
+
+    transition:.3s ease;
+
+    padding:10px 15px;
+
+    border-radius:30px;
+}
+
+nav a:hover{
+
+    color:#FFD6E7;
+
+    text-shadow:
+        0 0 5px #FFB6D9,
+        0 0 15px #FFB6D9,
+        0 0 25px rgba(255,182,217,.8);
+
+    background:rgba(255,255,255,.10);
+
+    transform:translateY(-2px);
+}
+
+
+.active-nav{
+
+    color:#FFF0F6 !important;
+
+    background:rgba(255,182,217,.15);
+
+    box-shadow:
+        0 0 10px #FFB6D9,
+        0 0 20px rgba(255,182,217,.6);
+
+    text-shadow:
+        0 0 5px #FFB6D9,
+        0 0 15px #FFB6D9,
+        0 0 30px #FFB6D9;
+}
+/* ======================================== HERO ======================================== */
+
+.hero{
+
+    position:relative;
+
+    height:100vh;
+
+    overflow:hidden;
+}
+
+.hero-video{
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+}
+
+.hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.15),
+        rgba(0,0,0,.25)
+    );
+}
+
+.hero-content{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    text-align:center;
+
+    width:90%;
+
+    z-index:2;
+}
+
+.hero h1{
+
+    font-size:5rem;
+
+    margin-bottom:20px;
+
+    color:white;
+
+    text-shadow:
+        0 0 15px rgba(255,255,255,.6);
+}
+
+.hero h2{
+
+    font-weight:400;
+
+    margin-bottom:30px;
+
+    color:#FFF8F0;
+}
+
+.hero-btn{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    background:#FFD6C2;
+
+    color:#5A3A2E;
+
+    font-weight:bold;
+}
+
+/* ======================================== SECTION ======================================== */
+
+section{
+
+    padding:100px 10%;
+}
+
+.section-title{
+
+    text-align:center;
+
+    font-size:2.8rem;
+
+    margin-bottom:50px;
+
+    color:#FFF8F0;
+
+    text-shadow:
+        0 0 10px rgba(255,255,255,.3);
+}
+
+/* ======================================== CARDS ======================================== */
+
+.cards-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+}
+
+.card{
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    backdrop-filter:blur(10px);
+
+    transition:.3s ease;
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 0 10px #FFB6D9,
+        0 0 20px rgba(255,182,217,.8),
+        0 0 40px rgba(255,182,217,.5),
+        0 0 60px rgba(255,182,217,.3);
+
+    border:1px solid rgba(255,182,217,.5);
+}
+
+.card h3{
+
+    margin-bottom:15px;
+
+    color:#FFD6C2;
+    text-align:center;
+}
+
+.card p{
+     
+    text-align:center;
+    line-height:1.8;
+}
+
+/* ======================================== PERSONAL MESSAGE ======================================== */
+
+.message-box{
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.08);
+
+    line-height:2;
+
+    text-align:center;
+
+    backdrop-filter:blur(15px);
+}
+
+/* ======================================== FOOTER ======================================== */
+
+footer{
+
+    padding:40px;
+
+    text-align:center;
+
+    background:rgba(0,0,0,.3);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ======================================== NAVIGATION ======================================== -->
+
+<nav>
+
+<div class="brand">
+Grace In Bloom
+</div>
+
+<ul>
+
+<li><a href="#home" class="active-nav">Home</a></li>
+<li><a href="#message">My Message</a></li>
+<li><a href="#verses">Bible Verses</a></li>
+<li><a href="#inspiration">Inspiration</a></li>
+<li><a href="#lessons">Life Lessons</a></li>
+
+</ul>
+
+</nav>
+
+<!-- ======================================== HERO ======================================== -->
+
+<section id="home" class="hero">
+
+<video autoplay muted loop playsinline class="hero-video">
+
+<source src="hero-video.mp4" type="video/mp4">
+
+</video>
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+
+<h1>
+You Sail Through
+</h1>
+
+<h2>
+Bloom With Grace • Grow With Purpose
+</h2>
+
+<a href="#message" class="hero-btn">
+Begin The Journey
+</a>
+
+</div>
+
+</section>
+
+<!-- ======================================== MESSAGE ======================================== -->
+
+<section id="message">
+
+<h2 class="section-title">
+A Message From My Heart💗
+</h2>
+
+<div class="message-box">
+
+Life is not about avoiding storms.
+
+It is about learning how to sail through them.
+
+Every challenge brings growth.
+Every setback teaches a lesson.
+Every new day brings another opportunity
+to become a better version of yourself.
+
+</div>
+
+</section>
+
+<!-- ======================================== BIBLE VERSES ======================================== -->
+
+<section id="verses">
+
+<h2 class="section-title">
+Faith & Scripture
+</h2>
+
+<div class="cards-grid">
+
+<div class="card">
+
+<h3>Jeremiah 29:11 📖✨</h3>
+
+<p>
+For I know the plans I have for you...
+</p>
+
+</div>
+
+<div class="card">
+<h3>Philippians 4:13 📖✨</h3>
+<p>
+I can do all things through Christ who strengthens me.
+</p>
+</div>
+
+<div class="card">
+<h3>Proverbs 3:5-6 📖✨</h3>
+<p>
+Trust in the Lord with all your heart.
+</p>
+</div>
+
+<div class="card">
+<h3>Numbers 6:26 📖✨</h3>
+<p>
+May YAHWEH look KINDLY on you, and Give you his PEACE!</p>
+</div>
+
+<div class="card">
+<h3>Deuteronomy 31:6 📖✨</h3>
+<p>
+Be strong and courageous. Do not fear or be in dread of them, for it is the Lordyour God who goes with you. He will not leave youor forsake you.”
+</div>
+
+<div class="card">
+<h3>Psalm 56:3 📖✨</h3>
+<p>
+When I am afraid, I put mytrust in you.
+</div>
+
+
+<div class="card">
+<h3>Mark 11:24 📖✨</h3>
+<p>
+Therefore I tell you, 
+whatever you 
+ask in prayer, 
+believe that you 
+have received it,
+and it will be yours
+</div>
+
+<div class="card">
+<h3>Psalm 34:4 📖✨</h3>
+<p>
+ I sought the Lord, 
+and he answered me 
+and delivered me 
+from all my fears.
+</div>
+
+<div class="card">
+<h3>Psalm 73:26 📖✨</h3>
+<p>
+ "My flesh 
+and my heart 
+may fail,
+ but God is the
+ strength of my heart
+ and my portion forever."
+</div>
+
+<div class="card">
+<h3>Jeremiah 17:14 📖✨</h3>
+<p>
+"Heal me, Lord, 
+and I will be healed; 
+save me and
+ I will be saved,
+ for you are 
+the one I praise."
+</div>
+
+<div class="card">
+<h3>Psalm 147:3 📖✨</h3>
+<p>
+ “He heals the
+ brokenhearted
+ and binds up 
+their wounds.”
+</div>
+
+<div class="card">
+<h3>Isaiah 40:31 📖✨</h3>
+<p>
+ But those who
+ hope in the LORD 
+will renew their strength. 
+They will soar on 
+wings like eagles; 
+they will run
+ and not grow weary, 
+they will walk 
+and not be faint.
+</div>
+
+
+
+</div>
+</section>
+
+<!-- ======================================== INSPIRATION ======================================== -->
+
+<section id="inspiration">
+
+<h2 class="section-title">
+Inspiration Garden
+</h2>
+
+<div class="inspiration-grid">
+
+    <div class="inspiration-item">
+        <img src="image1.png" alt="Bloom">
+    </div>
+
+    <div class="inspiration-item">
+        <img src="image2.png" alt="Faith">
+    </div>
+
+    <div class="inspiration-item">
+        <img src="image3.png" alt="Purpose">
+    </div>
+
+</div>
+
+<div class="cards-grid">
+
+    <div class="card">
+    <strong><p class="inspiration-caption">Bloom where God plants you.</p></strong>
+    </div>
+
+    <div class="card">
+    <strong><p class="inspiration-caption">Faith is stronger than fear.</p></strong>
+    </div>
+
+    <div class="card">
+    <strong><p class="inspiration-caption">Every season has a purpose.</p></strong>
+    </div>
+
+</div>
+
+<!-- ======================================== INSPIRATION JOURNAL ======================================== -->
+
+<section id="quote-book">
+
+    <h2 class="section-title">
+        Inspiration Journal
+    </h2>
+
+    <em><p class="journal-intro">
+        A collection of inspiration, faith, hope,
+        and gentle reminders to keep moving forward.
+    </p></em>
+
+    <div class="journal-container">
+
+        <div class="journal-book" id="journalBook">
+
+            <!-- NEXT PAGE UNDERNEATH -->
+
+            <div class="journal-next-page">
+
+                <img id="nextQuoteImage"
+                     src="quote2.png"
+                     alt="Next inspirational quote">
+
+            </div>
+
+            <!-- PAGE THAT TURNS -->
+
+            <div class="journal-turning-page"
+                 id="turningPage">
+
+                <div class="journal-page-front">
+
+                    <img id="currentQuoteImage"
+                         src="quote1.png"
+                         alt="Current inspirational quote">
+
+                </div>
+
+                <div class="journal-page-back"></div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <strong><p class="journal-caption">
+        Every page holds a reminder that your story is still unfolding.
+    </p></strong>
+
+</section>
+
+<!-- ======================================== POLAROID MEMORY LANE ======================================== -->
+
+<section id="lessons">
+
+    <h2 class="section-title">
+        Lessons Along The Way
+    </h2>
+
+    <p class="memory-intro">
+        Every experience leaves a memory.
+        Every challenge teaches a lesson.
+        Every season shapes the person we become.
+    </p>
+
+<!-- ======================================== POLAROID MEMORY LANE ======================================== -->
+
+<div class="memory-window">
+
+    <div class="memory-track" id="memoryTrack">
+
+                <!-- MEMORY 1 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">01</span>
+
+                    <h3>Growth</h3>
+
+                    <p>
+                        Growth requires patience.
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 2 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">02</span>
+
+                    <h3>Faith</h3>
+
+                    <p>
+                        Faith gives strength during uncertainty.
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 3 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">03</span>
+
+                    <h3>Purpose</h3>
+
+                    <p>
+                        Every experience teaches something valuable.
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 4 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">04</span>
+
+                    <h3>Resilience</h3>
+
+                    <p>
+                        It is the quiet strength from
+                        “Your weep are deep but not cheap.”
+                        You stand still in every fall.
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 5 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">05</span>
+
+                    <h3>Fortitude</h3>
+
+                    <p>
+                        It is the quiet strength that turns
+                        “Shed tears tonight” into
+                        “Stand tall tomorrow, Darling.”
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 6 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">06</span>
+
+                    <h3>Breakthrough</h3>
+
+                    <p>
+                        Every breakthrough begins with
+                        “Scared to where” that surpasses
+                        barriers to reach
+                        “Swear to get there.”
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 7 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">07</span>
+
+                    <h3>Failures</h3>
+
+                    <p>
+                        Better to cry in the middle of trying
+                        than to cry while standing still.
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 8 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">08</span>
+
+                    <h3>Trust</h3>
+
+                    <p>
+                        Self-doubt makes you "Stressed out",
+                        but God standout beyond any doubt.
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 9 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">09</span>
+
+                    <h3>Life</h3>
+
+                    <p>
+                        Live life to the fullest
+                        as if it's your last.
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 10 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">10</span>
+
+                    <h3>Gratefulness</h3>
+
+                    <p>
+                        This world can slowly take something
+                        from you: family, partner, friend,
+                        pets, or a dream.
+
+                        Be grateful for every milestone
+                        with them.
+
+                        It is only a glimpse of how
+                        short life can be.
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 11 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">11</span>
+
+                    <h3>Self-Love</h3>
+
+                    <p>
+                        When things are too much,
+                        you're feeling worn-out,
+                        walkout without a doubt.
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 12 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">12</span>
+
+                    <h3>Perseverance</h3>
+
+                    <p>
+                        It's either you win or learn in life.
+
+                        In the name of God it was never
+                        a loss, only gain. 💎
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 13 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">13</span>
+
+                    <h3>Courage</h3>
+
+                    <p>
+                        Do it Scared.
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 14 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">14</span>
+
+                    <h3>Kindness</h3>
+
+                    <p>
+                        A little kindness can save lives.
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 15 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">15</span>
+
+                    <h3>Motivation</h3>
+
+                    <p>
+                        Don't Drop it,
+                        till you Make it. 👊
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 16 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">16</span>
+
+                    <h3>Compassion</h3>
+
+                    <p>
+                        Your Weep Are Deep But Not Cheap.
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 17 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">17</span>
+
+                    <h3>Encouragement</h3>
+
+                    <p>
+                        Remember Your Tears Shares Prayers too.
+                    </p>
+
+                </div>
+
+
+                <!-- MEMORY 18 -->
+
+                <div class="memory-card">
+
+                    <span class="memory-number">18</span>
+
+                    <h3>Experience</h3>
+
+                    <p>
+                        Your defeat was never a deceit;
+                        It was a victory to journey.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    </div> <!-- END OF MEMORY TRACK -->
+
+</div> <!-- END OF MEMORY WINDOW -->
+
+
+<!-- ======================================== MEMORY CAPTION ======================================== -->
+
+<p class="memory-caption">
+
+    Every memory is a chapter.
+    Every lesson is part of becoming.
+
+</p>
+
+</section>
+<!-- ======================================== FOOTER ======================================== -->
+
+<footer>
+
+🌸 Grace In Bloom 🌸
+
+<br><br>
+
+<strong>Faith • Hope • Growth</strong>
+
+<br><br>
+
+<em>You Sail Through⚓</em>
+
+</footer>
+
+
+
+
+<script>
+
+const sections = document.querySelectorAll("section");
+
+const navLinks = document.querySelectorAll("nav a");
+
+window.addEventListener("scroll", () => {
+
+    let current = "";
+
+    sections.forEach(section => {
+
+        const sectionTop = section.offsetTop - 150;
+
+        const sectionHeight = section.clientHeight;
+
+        if (window.scrollY >= sectionTop) {
+
+            current = section.getAttribute("id");
+
+        }
+
+    });
+
+    navLinks.forEach(link => {
+
+        link.classList.remove("active-nav");
+
+        if (link.getAttribute("href") === "#" + current) {
+
+            link.classList.add("active-nav");
+
+        }
+
+    });
+
+
+</script>
+
+
+<script>
+
+/* ========================================
+   REALISTIC JOURNAL PAGE TURN ANIMATION
+======================================== */
+
+const journalImages = [
+
+    "quote1.png",
+    "quote2.png",
+    "quote3.png",
+    "quote4.png",
+    "quote5.png",
+    "quote6.png",
+    "quote7.png",
+    "quote8.png",
+    "quote9.png",
+    "quote10.png"
+
+];
+
+/* JOURNAL ELEMENTS */
+
+const turningPage =
+    document.getElementById("turningPage");
+
+const currentQuoteImage =
+    document.getElementById("currentQuoteImage");
+
+const nextQuoteImage =
+    document.getElementById("nextQuoteImage");
+
+/* CURRENT QUOTE */
+
+let currentPageIndex = 0;
+
+let isTurning = false;
+
+/* INITIAL IMAGES */
+
+currentQuoteImage.src = journalImages[0];
+
+nextQuoteImage.src = journalImages[1];
+
+/* TURN TO THE NEXT PAGE */
+
+function turnJournalPage(){
+
+    if(isTurning){
+        return;
+    }
+
+    isTurning = true;
+
+    const nextIndex =
+        (currentPageIndex + 1) % journalImages.length;
+
+    /* Show next quote underneath */
+
+    nextQuoteImage.src =
+        journalImages[nextIndex];
+
+    /* Animate the current page */
+
+    turningPage.classList.add("turn");
+
+}
+
+/* AFTER PAGE FINISHES TURNING */
+
+turningPage.addEventListener("transitionend", function(event){
+
+    if(event.propertyName !== "transform" || !isTurning){
+        return;
+    }
+
+    currentPageIndex =
+        (currentPageIndex + 1) % journalImages.length;
+
+    /* Update the top page to the newly revealed quote */
+
+    currentQuoteImage.src =
+        journalImages[currentPageIndex];
+
+    /* Reset the loose page without animating backwards */
+
+    turningPage.style.transition = "none";
+
+    turningPage.classList.remove("turn");
+
+    /* Apply the reset immediately */
+
+    turningPage.getBoundingClientRect();
+
+    requestAnimationFrame(function(){
+
+        turningPage.style.transition = "";
+
+        isTurning = false;
+
+    });
+
+});
+
+/* AUTOMATIC PAGE TURN EVERY 5 SECONDS */
+
+setInterval(turnJournalPage, 5000);
+
+</script>
+
+<script>
+
+/* ========================================
+   POLAROID MEMORY LANE ANIMATION
+======================================== */
+
+document.addEventListener("DOMContentLoaded", function(){
+
+    const memoryTrack =
+        document.getElementById("memoryTrack");
+
+    const memoryWindow =
+        document.querySelector(".memory-window");
+
+    if(!memoryTrack || !memoryWindow){
+
+        console.error("Memory Lane elements not found!");
+
+        return;
+    }
+
+    let memoryPaused = false;
+    let memoryMoving = false;
+
+    /* ========================================
+       MOVE MEMORY CARDS
+    ======================================== */
+
+    function moveMemory(){
+
+        if(memoryPaused || memoryMoving){
+            return;
+        }
+
+        const firstCard =
+            memoryTrack.querySelector(".memory-card");
+
+        if(!firstCard){
+            return;
+        }
+
+        memoryMoving = true;
+
+        const gap =
+            parseFloat(getComputedStyle(memoryTrack).gap) || 0;
+
+        const cardWidth =
+            firstCard.getBoundingClientRect().width;
+
+        const distance = cardWidth + gap;
+
+        memoryTrack.style.transition =
+            "transform 0.8s ease-in-out";
+
+        requestAnimationFrame(function(){
+
+            memoryTrack.style.transform =
+                `translateX(-${distance}px)`;
+
+        });
+
+    }
+
+    /* ========================================
+       RESET AFTER ANIMATION
+    ======================================== */
+
+    memoryTrack.addEventListener("transitionend", function(event){
+
+        if(
+            event.target !== memoryTrack ||
+            event.propertyName !== "transform" ||
+            !memoryMoving
+        ){
+            return;
+        }
+
+        const firstCard =
+            memoryTrack.querySelector(".memory-card");
+
+        memoryTrack.style.transition = "none";
+
+        memoryTrack.appendChild(firstCard);
+
+        memoryTrack.style.transform = "translateX(0)";
+
+        memoryTrack.offsetHeight;
+
+        memoryMoving = false;
+
+    });
+
+    /* ========================================
+       PAUSE WHEN HOVERED
+    ======================================== */
+
+    memoryWindow.addEventListener("mouseenter", function(){
+
+        memoryPaused = true;
+
+    });
+
+    memoryWindow.addEventListener("mouseleave", function(){
+
+        memoryPaused = false;
+
+    });
+
+    /* ========================================
+       PAUSE WHEN FOCUSED
+    ======================================== */
+
+    memoryWindow.addEventListener("focusin", function(){
+
+        memoryPaused = true;
+
+    });
+
+    memoryWindow.addEventListener("focusout", function(){
+
+        memoryPaused = false;
+
+    });
+
+    /* ========================================
+       AUTOMATIC SLIDING
+    ======================================== */
+
+    if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+
+        setInterval(moveMemory, 4000);
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
